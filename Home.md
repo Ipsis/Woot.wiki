@@ -1,5 +1,7 @@
 # Woot - The Mob Factory Mod
 
+![Banner](https://github.com/Ipsis/Woot/wiki/factory_tier_upgrades.png)
+
 # What Is Woot?
 Woot is alternative solution to the traditional mob farm in Minecraft. Instead of spawning mobs and creating some method to kill them and then collecting their loot, you can now create a mob factory. The big advantage is that is doesn't spawn any mobs ... WHAT!
 
@@ -18,14 +20,17 @@ The factory requires an inventory to put the loot into, which must be placed in 
 * Tier I
 * 5 x 5 base
 * Supports 2 x Tier I upgrades
+![Tier I](https://github.com/Ipsis/Woot/wiki/factory_tier_i.png)
 
 * Tier II
 * 7 x 7 base
 * Supports 4 x Tier II upgrades
+![Tier II](https://github.com/Ipsis/Woot/wiki/factory_tier_ii.png)
 
 * Tier III
 * 9 x 9 base
 * Supports 4 x Tier III upgrades
+![Tier III](https://github.com/Ipsis/Woot/wiki/factory_tier_iii.png)
 
 # Mob Programming
 To form the structure of the factory then the Mob Controller must be programmed with a specific passive or hostile mob.
@@ -41,6 +46,8 @@ The following upgrades are supported -
 * Spawn Mass - Increase the number of mobs that will spawn each time.
 * Decapitate - Increase the chance of getting a mob head.
 * XP Capture - Create XP shards from kills.
+
+![Upgrades](https://github.com/Ipsis/Woot/wiki/upgrades.png)
 
 # Power Cost
 Nothing in life is free and neither is this.
