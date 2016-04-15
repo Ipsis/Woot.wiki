@@ -42,14 +42,14 @@ The following upgrades are supported -
 * Decapitate - Increase the chance of getting a mob head.
 * XP Capture - Create XP shards from kills.
 
-# Power Cost - The Simple Bit
+# Power Cost
 Nothing in life is free and neither is this.
 To run the factory you need power.
 The more upgrades and higher level mob you want to use, the more RF you will need.
 
-# Power Cost - The Detailed Bit
-
-
+Each mob has an XP level.
+Each factory tier has an RF/tick cost for each XP level of the mob.
+Each upgrade costs a certain RF/tick cost to use.
 
 # Technical Information
 The factory is a multiblock. However only the Mob Factory block is a ticking tile entity. All structure formation checking is driven via events, not tick checking.
