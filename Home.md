@@ -17,6 +17,9 @@ As you increase in tiers, you can spawn more expensive mobs and add more upgrade
 The factory requires power which is supplied to the bottom face of the Mob Factory block.
 The factory requires an inventory to put the loot into, which must be placed in front of the Mob Factory block.
 
+The Mob Factory block is placed above the hole in the base.
+The Mob Controller block is placed above the Mob Factory block.
+
 |Tier|Size|Upgrades|Cost|
 |----|----|--------|----|
 |I   |5x5 |2 x Tier I upgrades |1000 RF per mob XP level|
@@ -36,7 +39,7 @@ The factory requires an inventory to put the loot into, which must be placed in 
 To form the structure of the factory then the Mob Controller must be programmed with a specific passive or hostile mob.
 Create a Mob Prism and then attack a mob. When you hit the mob the Prism, it will be programmed with that mob information. Then just right click the Mob Controller with the Mob Prism and you factory will be set.
 
-Harvesting the Mob Controller will return your programmed Mob Prism.
+Harvesting the Mob Controller will give you a programmed controller.
 
 # Upgrades
 
