@@ -1,5 +1,7 @@
 # Woot - The Mob Factory Mod
 
+![Banner](https://github.com/Ipsis/Woot/wiki/factory_tier_upgrades.png)
+
 # What Is Woot?
 Woot is alternative solution to the traditional mob farm in Minecraft. Instead of spawning mobs and creating some method to kill them and then collecting their loot, you can now create a mob factory. The big advantage is that is doesn't spawn any mobs ... WHAT!
 
@@ -15,17 +17,20 @@ As you increase in tiers, you can spawn more expensive mobs and add more upgrade
 The factory requires power which is supplied to the bottom face of the Mob Factory block.
 The factory requires an inventory to put the loot into, which must be placed in front of the Mob Factory block.
 
-* Tier I
-* 5 x 5 base
-* Supports 2 x Tier I upgrades
+|Tier|Size|Upgrades|Cost|
+|----|----|--------|----|
+|I   |5x5 |2 x Tier I upgrades |1000 RF per mob XP level|
+|II  |7x7 |4 x Tier II upgrades|2000 RF per mob XP level|
+|III |9x9 |4 x Tier III upgrades|4000 RF per mob XP level|
 
-* Tier II
-* 7 x 7 base
-* Supports 4 x Tier II upgrades
+**Tier I Factory**
+![Tier I](https://github.com/Ipsis/Woot/wiki/factory_tier_i.png)
 
-* Tier III
-* 9 x 9 base
-* Supports 4 x Tier III upgrades
+**Tier II Factory**
+![Tier II](https://github.com/Ipsis/Woot/wiki/factory_tier_ii.png)
+
+**Tier III Factory**
+![Tier III](https://github.com/Ipsis/Woot/wiki/factory_tier_iii.png)
 
 # Mob Programming
 To form the structure of the factory then the Mob Controller must be programmed with a specific passive or hostile mob.
@@ -34,22 +39,41 @@ Create a Mob Prism and then attack a mob. When you hit the mob the Prism, it wil
 Harvesting the Mob Controller will return your programmed Mob Prism.
 
 # Upgrades
+
+Upgrades can be applied to a factory. Higher tier upgrades require higher tier factories. Higher tier factories can use lower tier upgrades.
+
+Higher tier upgrades require the previous tier to be installed to work.
+
 The following upgrades are supported -
 
-* Looting - Apply looting I, II or III to each kill.
-* Spawn Rate - Increase the rate at which mobs will spawn.
-* Spawn Mass - Increase the number of mobs that will spawn each time.
-* Decapitate - Increase the chance of getting a mob head.
-* XP Capture - Create XP shards from kills.
+|Upgrade|Effect|Cost|
+|-------|------|----|
+|Looting I|Apply Looting I to kills|40 RF/tick|
+|Looting II|Apply Looting II to kills|80 RF/tick|
+|Looting III|Apply Looting III to kills|120 RF/tick|
+|Rate I|Spawn every 8 seconds|40 RF/tick|
+|Rate II|Spawn every 4 seconds|80 RF/tick|
+|Rate III|Spawn every 2 seconds|120 RF/tick|
+|Mass I|Spawn 4 mobs|40 RF/tick|
+|Mass II|Spawn 6 mobs|80 RF/tick|
+|Mass III|Spawn 8 mobs|120 RF/tick|
+|Decapitate I|20% chance of head drop|40 RF/tick|
+|Decapitate II|40% chance of head drop|80 RF/tick|
+|Decapitate III|80% chance of head drop|120 RF/tick|
+|XP I|20% extra XP|40 RF/tick|
+|XP II|40% extra XP|80 RF/tick|
+|XP III|80% extra XP|120 RF/tick|
+
+![Upgrades](https://github.com/Ipsis/Woot/wiki/upgrades.png)
 
 # Power Cost
 Nothing in life is free and neither is this.
 To run the factory you need power.
 The more upgrades and higher level mob you want to use, the more RF you will need.
 
-Each mob has an XP level.
-Each factory tier has an RF/tick cost for each XP level of the mob.
-Each upgrade costs a certain RF/tick cost to use.
+* Each mob has an XP level.
+* Each factory tier has an RF/tick cost for each XP level of the mob.
+* Each upgrade costs a certain RF/tick cost to use.
 
 # Technical Information
 The factory is a multiblock. However only the Mob Factory block is a ticking tile entity. All structure formation checking is driven via events, not tick checking.
@@ -59,4 +83,3 @@ When a unique pairing of mob and looting level is created, then the mod will int
 By default 100 mobs will be sampled and they are created every 40 ticks.
 
 The loot tables are not stored, but generated whenever a unique mob/looting level is programmed into a factory. The loot tables are shared among all the players.
-
