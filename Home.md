@@ -64,7 +64,9 @@ The following upgrades are supported -
 |XP II|40% extra XP|80 RF/tick|
 |XP III|80% extra XP|120 RF/tick|
 
-![Upgrades](https://github.com/Ipsis/Woot/wiki/upgrades.png)
+![Tier I Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_i_upgrades.png)
+![Tier II Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_ii_upgrades.png)
+![Tier III Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_iii_upgrades.png)
 
 # Power Cost
 Nothing in life is free and neither is this.
