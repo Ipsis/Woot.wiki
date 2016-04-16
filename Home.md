@@ -20,6 +20,9 @@ The factory requires an inventory to put the loot into, which must be placed in 
 The Mob Factory block is placed above the hole in the base.
 The Mob Controller block is placed above the Mob Factory block.
 
+![Layout](https://github.com/Ipsis/Woot/wiki/layout.png)
+![Layout](https://github.com/Ipsis/Woot/wiki/connections.png)
+
 |Tier|Size|Upgrades|Cost|
 |----|----|--------|----|
 |I   |5x5 |2 x Tier I upgrades |1000 RF per mob XP level|
