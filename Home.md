@@ -9,6 +9,10 @@ The basic idea is that you create the factory structure, then supply it with eno
 
 You can apply upgrades to the factory to increase spawn rate, add looting etc.
 
+# Links
+* [CurseForge](http://minecraft.curseforge.com/projects/woot)
+* [Minecraft Forum Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2659457-woot-the-alternative-mob-factory)
+
 # The Factory
 There are three tiers of factory.
 Each tier can be built on the previous tier.
