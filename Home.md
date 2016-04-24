@@ -33,6 +33,9 @@ The Mob Controller block is placed above the Mob Factory block.
 |II  |7x7 |4 x Tier II upgrades|2000 RF per mob XP level|
 |III |9x9 |4 x Tier III upgrades|4000 RF per mob XP level|
 
+Use the layout block to show you a visual guide to the factory layout.
+Right click the layout block to cycle through the different tiers.
+
 **Tier I Factory**
 ![Tier I](https://github.com/Ipsis/Woot/wiki/factory_tier_i.png)
 
