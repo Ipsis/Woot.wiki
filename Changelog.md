@@ -1,3 +1,13 @@
+## 1.9-0.6.0-beta (unreleased)
+### Features
+- Added an efficiency upgrade, which reduces the RF cost.
+- Redstone signal will now stop the factory.
+
+### Fixes
+- Prism/Controller now shows wither skeleton. Only counts for new captures and programming. [#30]
+- Cleanup markDirty usage to ensure changes to NBT are saved [#32]
+- Add sound to the XP shard and remove the swing sound [#33]
+
 ## 1.9-0.5.0-beta
 ### Features
 - Right click on factory bock will show configuration in chat.
