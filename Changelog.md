@@ -1,4 +1,4 @@
-## 1.9-0.6.0-beta (unreleased)
+## 1.9-0.6.0-beta
 ### Features
 - Added an efficiency upgrade, which reduces the RF cost.
 - Redstone signal will now stop the factory.
