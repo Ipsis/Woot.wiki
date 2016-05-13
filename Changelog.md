@@ -1,3 +1,7 @@
+## 1.9-0.6.1-beta
+### Fixes
+- Add a recipe for the layout block - oh the shame. [#35]
+
 ## 1.9-0.6.0-beta
 ### Features
 - Added an efficiency upgrade, which reduces the RF cost.
