@@ -1,3 +1,8 @@
+## 1.9.4-0.1.0-beta
+### Features
+- Initial version
+- Requires Forge >= 1.9.4-12.17.0.1922-1.9.4
+
 ## 1.9-0.6.1-beta
 ### Fixes
 - Add a recipe for the layout block - oh the shame. [#35]
