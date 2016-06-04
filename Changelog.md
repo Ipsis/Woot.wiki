@@ -1,11 +1,17 @@
 ## 1.9.4-0.2.0-beta (To Be Released)
 ### Features
-- McJty's The One Probe support
+- Add required factory tier to the Prism tooltip [#45]
+- Right click unformed factory will tell you in chat which blocks are wrong [#42]
 - Added itemSkull OreDictionary to all my recipes [#40]
+- McJty's The One Probe support [#37]
 
 ### Fixes
+- Fixed loot not generating after redstone toggle [#43]
+- Add a recipe for the Efficiency upgrades - yes I did it again! [#39]
 - Fix side of block rendering when not formed. [#36]
-- Add a recipe for the Efficiency upgrades. [#39]
+
+### Credits
+ - tommyTT: for suggesting some of the above improvements.
 
 ## 1.9.4-0.1.0-beta
 ### Features
