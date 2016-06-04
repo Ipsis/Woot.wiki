@@ -1,9 +1,11 @@
 ## 1.9.4-0.2.0-beta (To Be Released)
 ### Features
 - McJty's The One Probe support
+- Added itemSkull OreDictionary to all my recipes [#40]
 
 ### Fixes
 - Fix side of block rendering when not formed. [#36]
+- Add a recipe for the Efficiency upgrades. [#39]
 
 ## 1.9.4-0.1.0-beta
 ### Features
