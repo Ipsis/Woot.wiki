@@ -1,4 +1,4 @@
-## 1.9.4-0.2.0-beta (To Be Released)
+## 1.9.4-0.2.0-beta
 ### Features
 - Add required factory tier to the Prism tooltip [#45]
 - Right click unformed factory will tell you in chat which blocks are wrong [#42]
