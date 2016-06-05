@@ -98,3 +98,8 @@ When a unique pairing of mob and looting level is created, then the mod will int
 By default 100 mobs will be sampled and they are created every 40 ticks.
 
 The loot tables are not stored, but generated whenever a unique mob/looting level is programmed into a factory. The loot tables are shared among all the players.
+
+There is a catch to the loot generation.
+Some mobs have a chance of dropping extra loot, such as armor or tools. For example zombies have a 0.01% chance of dropping a sword or shovel on normal/easy difficulty. Since for a mob/looting level there are only 100 spawns sampled, there is a chance that the mod will never see those rarer drops.
+
+Since the loot is not preserved over game restarts, you may see different loot drops on different play sessions. Using the zombie as an example again, the mod may have seen a shovel drop during your game sessions. You stop and restart the game and this time the mod might not see the shovel drop when it samples the loot drops.
