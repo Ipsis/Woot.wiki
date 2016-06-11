@@ -104,7 +104,7 @@ The Tier X Mobs values are used to override the default tier values for those mo
 
     # prevent Wither Skeletons and Zombies from being used
     S:globalPrismBlacklist <
-        Woot:Wither:Skeleton,
+        Woot:Wither:Skeleton
         Woot:none:Zombie
     >
 
