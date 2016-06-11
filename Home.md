@@ -117,6 +117,8 @@ The Tier X Mobs values are used to override the default tier values for those mo
 The mob names to use in the configuration file are always of the form
     Woot:none:mcname
 
+The middle part of the name is only used in special circumstances, such as the Wither Skeleton.
+
 eg. Woot:none:Zombie, Woot:none:WitherBoss, Woot:Wither:Skeleton
 
 You can see which name maps to which mob by using the prism and the internal Woot mob name will be shown in chat.
