@@ -1,11 +1,11 @@
 ## 1.9.4-0.3.0-beta (Next release)
 ### Features
-- Extra configuration to set a tier requirement for a mob [#52]
 - Blacklist is now based off Woot formatted names, not Minecraft. See the Wiki.
-- You can now access the factory information via the controller block [#44]
-- Add RF input texture to the base of the Mob Factory block [51]
 - Added matching texture to top of factory and bottom of controller to indicate that they connect
 - Add commands to show the mob tier mapping and mob blacklist
+- Extra configuration to set a tier requirement for a mob [#52]
+- Add RF input texture to the base of the Mob Factory block [51]
+- You can now access the factory information via the controller block [#44]
 
 ### Fixes
 - No more strange noises from the factory, which was the FakePlayer equip item sound! [#47]
