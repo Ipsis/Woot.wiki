@@ -115,6 +115,7 @@ The Tier X Mobs values are used to override the default tier values for those mo
 
 ## Mob Names
 The mob names to use in the configuration file are always of the form
+
     Woot:none:mcname
 
 The middle part of the name is only used in special circumstances, such as the Wither Skeleton.
@@ -128,22 +129,27 @@ There are a few commands provided in woot for admin usage. They are used to eith
 
 ## Dump Mob Tables
 This command dumps the current mob loot tables and how many entries are used in each.
+
     /woot dump table
 
 ### Dump Mob Names
 This command dumps the current mob names that the mod knows about.
+
     /woot dump mobs
 
 ### Dump Tier Mapping
 This command dumps the mob to tier mapping that has been setup by the configuration file.
+
     /woot dump tiers
 
 ### Dump Blacklist
 This command dumps the mobs that are blacklisted.
+
     /woot dump blacklist
 
 ### Flush Loot Tables
 This command can be used to flush all learned loot tables, or a specific mod/looting entry.
+
     /woot flush all
     /woot flush mobname looting
 
