@@ -123,8 +123,33 @@ eg. Woot:none:Zombie, Woot:none:WitherBoss, Woot:Wither:Skeleton
 
 You can see which name maps to which mob by using the prism and the internal Woot mob name will be shown in chat.
 
-#Commands
-There are a few commands provided in woot for admin usage. They are used to either dump information or to reset the learned loot drops. TBD
+# Commands
+There are a few commands provided in woot for admin usage. They are used to either dump information or to reset the learned loot drops.
+
+## Dump Mob Tables
+This command dumps the current mob loot tables and how many entries are used in each.
+    /woot dump table
+
+### Dump Mob Names
+This command dumps the current mob names that the mod knows about.
+    /woot dump mobs
+
+### Dump Tier Mapping
+This command dumps the mob to tier mapping that has been setup by the configuration file.
+    /woot dump tiers
+
+### Dump Blacklist
+This command dumps the mobs that are blacklisted.
+    /woot dump blacklist
+
+### Flush Loot Tables
+This command can be used to flush all learned loot tables, or a specific mod/looting entry.
+    /woot flush all
+    /woot flush mobname looting
+
+Looting is NO_ENCHANT, LOOTING_I, LOOTING_II or LOOTING_III.
+
+Flushing entries will cause the mod to start learning the loot again.
 
 # Technical Information
 The factory is a multiblock. However only the Mob Factory block is a ticking tile entity. All structure formation checking is driven via events, not tick checking.
