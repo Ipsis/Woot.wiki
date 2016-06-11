@@ -9,6 +9,7 @@
 
 ### Fixes
 - No more strange noises from the factory, which was the FakePlayer equip item sound! [#47]
+- Factory will now form when doDaylightCycle is false [#53]
 
 ## 1.9.4-0.2.0-beta
 ### Features
