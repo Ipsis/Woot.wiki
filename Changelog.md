@@ -8,8 +8,8 @@
 - You can now access the factory information via the controller block [#44]
 
 ### Fixes
-- No more strange noises from the factory, which was the FakePlayer equip item sound! [#47]
 - Factory will now form when doDaylightCycle is false [#53]
+- No more strange noises from the factory, which was the FakePlayer equip item sound! [#47]
 
 ## 1.9.4-0.2.0-beta
 ### Features
