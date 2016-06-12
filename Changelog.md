@@ -1,4 +1,4 @@
-## 1.9.4-0.3.0-beta (Next release)
+## 1.9.4-0.3.0-beta
 ### Features
 - Blacklist is now based off Woot formatted names, not Minecraft. See the Wiki.
 - Added matching texture to top of factory and bottom of controller to indicate that they connect
