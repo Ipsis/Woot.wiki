@@ -1,3 +1,8 @@
+## 1.10-0.1.0-beta
+### Features
+- Fixup build for 1.10 based off 1.9.4-0.3.0-beta
+- Forge 1.10-12.18.0.2000-1.10.0
+
 ## 1.9.4-0.3.0-beta
 ### Features
 - Blacklist is now based off Woot formatted names, not Minecraft. See the Wiki.
