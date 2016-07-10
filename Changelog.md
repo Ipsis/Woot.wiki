@@ -1,4 +1,4 @@
-## 1.10-0.2.0-alpha
+## 1.10-0.2.1-alpha
 ### Features
 - Statistics based loot generation
 - Persistent loot data over game save/load
