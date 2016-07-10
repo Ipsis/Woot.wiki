@@ -1,3 +1,18 @@
+## 1.10-0.2.0-alpha
+### Features
+- Statistics based loot generation
+- Persistent loot data over game save/load
+- Tier IV added
+- New progression system
+- New option to remap the XP cost of a mob
+- New admin command to give you a programmed prism
+- New admin command to show learned items and their drop rate
+- New config option to blacklist loot drops
+- New config option to enable whitelisting of mobs in the prism - will override the blacklist
+
+### Fixes
+- Fixed the reversed order of decapitation upgrades
+
 ## 1.10-0.1.0-beta
 ### Features
 - Fixup build for 1.10 based off 1.9.4-0.3.0-beta
