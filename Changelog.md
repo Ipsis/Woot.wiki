@@ -1,7 +1,7 @@
 ## 1.10-0.2.1-alpha
 ### Features
 - Statistics based loot generation
-- Persistent loot data over game save/load
+- Persistent loot data over game save/load [woot/loot.json]
 - Tier IV added
 - New progression system
 - New option to remap the XP cost of a mob
