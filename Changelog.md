@@ -1,3 +1,7 @@
+## 1.10-0.2.2-alpha
+### Fixes
+- Allow the user to create UnderIron [#70]
+
 ## 1.10-0.2.1-alpha
 ### Features
 - Statistics based loot generation
