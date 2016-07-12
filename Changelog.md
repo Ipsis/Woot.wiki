@@ -1,4 +1,7 @@
-## 1.10-0.2.2-alpha
+## 1.10.2-0.2.2-alpha
+### Features
+- Forge 1.10.2-12.18.0.2010
+
 ### Fixes
 - Allow the user to create UnderIron [#70]
 
