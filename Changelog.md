@@ -1,3 +1,7 @@
+## 1.10-2-0.2.3-alpha
+### Fixes
+- Recipes now use the correct type of books [#73]
+
 ## 1.10.2-0.2.2-alpha
 ### Features
 - Forge 1.10.2-12.18.0.2010
