@@ -1,4 +1,15 @@
-## 1.10-2-0.2.3-alpha
+## 1.10.2-0.2.4-alpha
+Please remove your Woot.cfg file to ensure that the new power values etc are being used.
+
+### Features
+- "Naughty" mods that spawn items in LivingDropsEvent rather than adding to the drop list, will now have their items hoovered up during the learning phase. This means that those items will now be counted towards mob loot drops. Of course if you drop anything near the factory then you will lose it as well!
+- Reworked the power calculation. Feedback is appreciated on if it is too expensive, too cheap still etc.
+
+### Fixes
+- Recipes now handle enchanted books correctly - no really I've fixed it this time [#79]
+- Blaze can be used in T4 factories [#80]
+
+## 1.10.2-0.2.3-alpha
 ### Fixes
 - Recipes now use the correct type of books [#73]
 
