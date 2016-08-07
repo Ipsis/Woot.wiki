@@ -1,6 +1,6 @@
 ## 1.10.2-0.2.4-alpha
 Please remove your Woot.cfg file to ensure that the new power values etc are being used.
-If you add new mods with new mob drops, then it is recommended to remove the Woot.json file as well to force all the factories to relearn.
+If you add new mods with new mob drops, then it is recommended to remove the Woot/loot.json file as well to force all the factories to relearn.
 
 ### Features
 - "Naughty" mods that spawn items in LivingDropsEvent rather than adding to the drop list, will now have their items hoovered up during the learning phase. This means that those items will now be counted towards mob loot drops. Of course if you drop anything near the factory then you will lose it as well!
