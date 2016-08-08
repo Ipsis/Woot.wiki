@@ -1,5 +1,5 @@
 ## 1.10.2-0.2.5-alpha
-For all alpha release, please remove the Woot/loot.json file before startin your game.
+For all alpha release, please remove the Woot/loot.json file before starting your game.
 
 ### Fixes
 - Changed how I capture items from mods that spawn items in the world, rather than using the event drop list. This closes the exploit of players dropping items near the factory and the controller vanishing when broken. [#87]
