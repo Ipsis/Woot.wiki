@@ -1,3 +1,17 @@
+## 1.10.2-0.2.6-beta (next)
+Please remove the Woot/loot.json before loading this mod version for the first time.
+Please remove the woot.cfg file to ensure that the new power values are being used.
+This is only required if you are using the 1.10.2 version for the first time.
+
+### Features
+- Added extender and proxy block to allow inventories and power connection below the factory. [#76]
+    - Vertical column of extender blocks below factory, then proxy block at the end extender blocks.
+- Factory now stores 10,000,000 RF
+- Cleanup of the woot command
+
+### Fixes
+- Fixed the tier name in tooltips [#86]
+
 ## 1.10.2-0.2.5-alpha
 For all alpha release, please remove the Woot/loot.json file before starting your game.
 
