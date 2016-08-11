@@ -1,7 +1,5 @@
 ## 1.10.2-0.2.6-beta (next)
-Please remove the Woot/loot.json before loading this mod version for the first time.
-Please remove the woot.cfg file to ensure that the new power values are being used.
-This is only required if you are using the 1.10.2 version for the first time.
+Please remove the woot.cfg file to ensure that the new power values are being used, if you are using the 1.10.2 version for the first time.
 
 ### Features
 - Added extender and proxy block to allow inventories and power connection below the factory. [#76]
