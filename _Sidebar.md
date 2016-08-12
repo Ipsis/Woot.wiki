@@ -5,6 +5,7 @@
 
 **Blocks**
 * [Factory](Woot-FactoryBlocks)
+* [Power](Woot-Power)
 * [Upgrades](Woot-Upgrades)
 * [Proxy](Woot-Proxy)
 * [Layout](Woot-Layout)

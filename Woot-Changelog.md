@@ -1,0 +1,60 @@
+## 1.10.2-0.2.6-beta (next)
+Please remove the woot.cfg file to ensure that the new power values are being used, if you are using the 1.10.2 version for the first time.
+
+### Features
+- Added extender and proxy block to allow inventories and power connection below the factory. [#76]
+    - Vertical column of extender blocks below factory, then proxy block at the end extender blocks.
+- Factory now stores 10,000,000 RF
+- Cleanup of the woot command
+
+### Fixes
+- Fixed the tier name in tooltips [#86]
+
+## 1.10.2-0.2.5-alpha
+For all alpha release, please remove the Woot/loot.json file before starting your game.
+
+### Fixes
+- Changed how I capture items from mods that spawn items in the world, rather than using the event drop list. This closes the exploit of players dropping items near the factory and the controller vanishing when broken. [#87]
+
+## 1.10.2-0.2.4-alpha
+Please remove your Woot.cfg file to ensure that the new power values etc are being used.
+If you add new mods with new mob drops, then it is recommended to remove the Woot/loot.json file as well to force all the factories to relearn.
+
+### Features
+- "Naughty" mods that spawn items in LivingDropsEvent rather than adding to the drop list, will now have their items hoovered up during the learning phase. This means that those items will now be counted towards mob loot drops. Of course if you drop anything near the factory then you will lose it as well!
+- Reworked the power calculation. Feedback is appreciated on if it is too expensive, too cheap still etc.
+
+### Fixes
+- Recipes now handle enchanted books correctly - no really I've fixed it this time [#79]
+- Blaze can be used in T4 factories [#80]
+
+## 1.10.2-0.2.3-alpha
+### Fixes
+- Recipes now use the correct type of books [#73]
+
+## 1.10.2-0.2.2-alpha
+### Features
+- Forge 1.10.2-12.18.0.2010
+
+### Fixes
+- Allow the user to create UnderIron [#70]
+
+## 1.10-0.2.1-alpha
+### Features
+- Statistics based loot generation
+- Persistent loot data over game save/load [woot/loot.json]
+- Tier IV added
+- New progression system
+- New option to remap the XP cost of a mob
+- New admin command to give you a programmed prism
+- New admin command to show learned items and their drop rate
+- New config option to blacklist loot drops
+- New config option to enable whitelisting of mobs in the prism - will override the blacklist
+
+### Fixes
+- Fixed the reversed order of decapitation upgrades
+
+## 1.10-0.1.0-beta
+### Features
+- Fixup build for 1.10 based off 1.9.4-0.3.0-beta
+- Forge 1.10-12.18.0.2000-1.10.0

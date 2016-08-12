@@ -21,7 +21,7 @@ The Tier X Mobs values are used to override the default tier values for those mo
         Woot:none:Blaze
     >
 
-## Mob Names
+## Mob Name
 The mob names to use in the configuration file are always of the form
 
     Woot:none:mcname

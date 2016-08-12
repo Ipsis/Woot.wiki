@@ -9,97 +9,24 @@ The basic idea is that you create the factory structure, then supply it with eno
 
 You can apply upgrades to the factory to increase spawn rate, add looting etc.
 
-# Links
-* [CurseForge](http://minecraft.curseforge.com/projects/woot)
-* [Minecraft Forum Thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2659457-woot-the-alternative-mob-factory)
-
-# The Factory
-There are three tiers of factory.
-Each tier can be built on the previous tier.
-As you increase in tiers, you can spawn more expensive mobs and add more upgrades, however the RF/tick cost goes up as well.
-
-The factory requires power which is supplied to the bottom face of the Mob Factory block.
-The factory requires an inventory to put the loot into, which must be placed in front of the Mob Factory block.
-
-The Mob Factory block is placed above the hole in the base.
-The Mob Controller block is placed above the Mob Factory block.
-
-![Layout](https://github.com/Ipsis/Woot/wiki/layout.png)
-![Layout](https://github.com/Ipsis/Woot/wiki/connections.png)
-
-|Tier|Size|Upgrades|Cost|
-|----|----|--------|----|
-|I   |5x5 |2 x Tier I upgrades |1000 RF per mob XP level|
-|II  |7x7 |4 x Tier II upgrades|2000 RF per mob XP level|
-|III |9x9 |4 x Tier III upgrades|4000 RF per mob XP level|
-
-Use the layout block to show you a visual guide to the factory layout.
-Right click the layout block to cycle through the different tiers.
-
-**Tier I Factory**
-![Tier I](https://github.com/Ipsis/Woot/wiki/factory_tier_i.png)
-
-**Tier II Factory**
-![Tier II](https://github.com/Ipsis/Woot/wiki/factory_tier_ii.png)
-
-**Tier III Factory**
-![Tier III](https://github.com/Ipsis/Woot/wiki/factory_tier_iii.png)
-
-# Mob Programming
-To form the structure of the factory then the Mob Controller must be programmed with a specific passive or hostile mob.
-Create a Mob Prism and then attack a mob. When you hit the mob the Prism, it will be programmed with that mob information. Then just right click the Mob Controller with the Mob Prism and you factory will be set.
-
-Harvesting the Mob Controller will give you a programmed controller.
-
-# Upgrades
-
-Upgrades can be applied to a factory. Higher tier upgrades require higher tier factories. Higher tier factories can use lower tier upgrades.
-
-Higher tier upgrades require the previous tier to be installed to work.
-
-The following upgrades are supported -
-
-|Upgrade|Effect|Cost|
-|-------|------|----|
-|Looting I|Apply Looting I to kills|40 RF/tick|
-|Looting II|Apply Looting II to kills|80 RF/tick|
-|Looting III|Apply Looting III to kills|120 RF/tick|
-|Rate I|Spawn every 8 seconds|40 RF/tick|
-|Rate II|Spawn every 4 seconds|80 RF/tick|
-|Rate III|Spawn every 2 seconds|120 RF/tick|
-|Mass I|Spawn 4 mobs|40 RF/tick|
-|Mass II|Spawn 6 mobs|80 RF/tick|
-|Mass III|Spawn 8 mobs|120 RF/tick|
-|Decapitate I|20% chance of head drop|40 RF/tick|
-|Decapitate II|40% chance of head drop|80 RF/tick|
-|Decapitate III|80% chance of head drop|120 RF/tick|
-|XP I|20% extra XP|40 RF/tick|
-|XP II|40% extra XP|80 RF/tick|
-|XP III|80% extra XP|120 RF/tick|
-
-![Tier I Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_i_upgrades.png)
-![Tier II Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_ii_upgrades.png)
-![Tier III Upgraded](https://github.com/Ipsis/Woot/wiki/factory_tier_iii_upgrades.png)
-
-# Power Cost
-Nothing in life is free and neither is this.
-To run the factory you need power.
-The more upgrades and higher level mob you want to use, the more RF you will need.
-
-* Each mob has an XP level.
-* Each factory tier has an RF/tick cost for each XP level of the mob.
-* Each upgrade costs a certain RF/tick cost to use.
-
 # Technical Information
 The factory is a multiblock. However only the Mob Factory block is a ticking tile entity. All structure formation checking is driven via events, not tick checking.
 
-When a unique pairing of mob and looting level is created, then the mod will internally create and kill a number of that mob type, storing the loot drops. When the sample amount is reached, no more mobs are created. The loot generated is randomly chosen from the table created from the fake kills.
+So the mob learning .... how does that work?
 
-By default 100 mobs will be sampled and they are created every 40 ticks.
+The mod creates a table of loot drops for:
 
-The loot tables are not stored, but generated whenever a unique mob/looting level is programmed into a factory. The loot tables are shared among all the players.
+* mob with no looting
+* mob with looting I
+* mob with looting II
+* mob with looting III
 
-There is a catch to the loot generation.
-Some mobs have a chance of dropping extra loot, such as armor or tools. For example zombies have a 0.01% chance of dropping a sword or shovel on normal/easy difficulty. Since for a mob/looting level there are only 100 spawns sampled, there is a chance that the mod will never see those rarer drops.
+These tables are server wide and are only created when someone creates a factory with a new mob/looting pairing. The information in these tables are stored server-side in a file Woot.json.
 
-Since the loot is not preserved over game restarts, you may see different loot drops on different play sessions. Using the zombie as an example again, the mod may have seen a shovel drop during your game sessions. You stop and restart the game and this time the mod might not see the shovel drop when it samples the loot drops.
+When a new mob/looting pairing factory is created, the mod starts generating mobs that never spawn in the world, killing them with a FakePlayer and seeing what loot has been generated using the LivingDropsEvent. When a certain number of fake kills of that mob/looting have been processed, the mod stops learning and generates mob drops based on the information that it has aquired.
+
+Some "naughty" mods spawn items in the world when they process the LivingDropsEvent rather than adding them to the drops list and letting Forge spawn the items. Therefore during learning, the factory will be checking a small area at the fake spawning point, looking for those extra items.
+
+If a mod is removed after loot that it generates has been learned, then on load, those items are processed as bedrock and ignored.
+
+If new mods are added that generate loot for mobs that have already been learned, then the loot tables need flushed, either via the flush command or by deleting the Woot.json file.
