@@ -3,6 +3,15 @@
 * [Curse Downloads](https://minecraft.curseforge.com/projects/woot/files)
 * [Minecraft Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2659457-woot-the-alternative-mob-factory)
 
+**Blocks**
+* [Factory](Woot-FactoryBlocks)
+* [Upgrades](Woot-Upgrades)
+* [Proxy](Woot-Proxy)
+* [Layout](Woot-Layout)
+
+**Items**
+* [Prism](Woot-Prism)
+
 **Mod Configuration**
 * [Config File](Woot-ConfigFile)
 * [Commands](Woot-Commands)
