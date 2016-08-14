@@ -1,4 +1,4 @@
-## 1.10.2-0.2.6-beta (next)
+## 1.10.2-0.2.6-beta
 Please remove the woot.cfg file to ensure that the new power values are being used, if you are using the 1.10.2 version for the first time.
 
 ### Features
