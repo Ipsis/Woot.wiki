@@ -3,6 +3,7 @@ Please remove the woot.cfg file to ensure that you are using the most recent pow
 
 ### Features
 - Power now balanced around multiples of a "Fully Operational EnderIO Stirling Generator"
+- Dye recipe costs have been reduced in terms of obsidian required
 
 ### Fixes
 - Try again to fix the mob drops spawning while learning drops from certain mods [#90]
