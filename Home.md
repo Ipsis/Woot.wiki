@@ -23,9 +23,11 @@ The mod creates a table of loot drops for:
 
 These tables are server wide and are only created when someone creates a factory with a new mob/looting pairing. The information in these tables are stored server-side in a file Woot.json.
 
-When a new mob/looting pairing factory is created, the mod starts generating mobs that never spawn in the world, killing them with a FakePlayer and seeing what loot has been generated using the LivingDropsEvent. When a certain number of fake kills of that mob/looting have been processed, the mod stops learning and generates mob drops based on the information that it has aquired.
+When a new mob/looting pairing factory is created, Woot needs to work out what loot that mob can drop. To do this it creates the mob entity, but doesn't spawn it in the world. It then kills the entity with a FakePlayer and processes the resultant LivingDropsEvent, which is then cancels. Therefore nothing is actually spawned into the world.
 
-Some "naughty" mods spawn items in the world when they process the LivingDropsEvent rather than adding them to the drops list and letting Forge spawn the items. Therefore during learning, the factory will be checking a small area at the fake spawning point, looking for those extra items.
+This learning continues on until a maximum number of mob kills of that mob/looting pairing have been sampled. When this maximum is reached, this fake spawning for the mob/looting pair is stopped.
+
+Some "naughty" mods spawn items in the world when they process the LivingDropsEvent rather than adding them to the drops list and letting Forge spawn the items. Therefore during learning, the factory will be checking a small area at the fake spawning point, looking for those extra items. The fake spawning point has to be clear of blocks, or the drops will be forced out of the blocks. Therefore a small 3x3 area will be created directly below the factory at bedrock level. This leaves a clear area for those mob drops to be spawned and then hoovered up by the learning system.
 
 If a mod is removed after loot that it generates has been learned, then on load, those items are processed as bedrock and ignored.
 
