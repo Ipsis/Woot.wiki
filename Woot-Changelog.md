@@ -1,3 +1,13 @@
+## 1.10.2-0.2.7-beta - The Swampy Update
+Please remove the woot.cfg file to ensure that you are using the most recent power values.
+
+### Features
+- Power now balanced around multiples of a "Fully Operational EnderIO Stirling Generator"
+
+### Fixes
+- Try again to fix the mob drops spawning while learning drops from certain mods [#90]
+- Add the give command synopsis to the woot command help [#89]
+
 ## 1.10.2-0.2.6-beta
 Please remove the woot.cfg file to ensure that the new power values are being used, if you are using the 1.10.2 version for the first time.
 
