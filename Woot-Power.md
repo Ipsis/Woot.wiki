@@ -9,6 +9,7 @@ It costs power to generate the loot from the mob programmed into the factory. De
     RFt = baseRF * DEF_BASE_RATE_TICK
     RFmob = DEF_XP_RF_TICK * xpLevel * DEF_BASE_RATE_TICKS
     RFupgrade = upgradeRFtick * DEF_BASE_RATE_TICKS
-    RFtotal = RFt = (RFmob * mobCount) + RFupgrade
+    RFcount = RFmob + ((RFmob * 0.33) * (mobCount - 1))
+    RFtotal = RFt + RFcount + RFupgrade
 
     RFtick = RFtotal / spawnTime
