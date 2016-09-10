@@ -1,3 +1,10 @@
+## 1.10.2-1.0.0
+
+### Features
+- Proxy now accepts redstone signal [#97]
+- New recipe for changing structure block to casing [#91]
+- New recipe for clearing a programmed prism [#93]
+
 ## 1.10.2-0.2.7-beta - The Swampy Update
 Please remove the woot.cfg file to ensure that you are using the most recent power values.
 
