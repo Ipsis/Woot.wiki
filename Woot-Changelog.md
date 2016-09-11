@@ -1,3 +1,9 @@
+## 1.10.2-1.1.0 (To Be Released)
+
+### Features
+- Added support for Charged Creepers [#98]
+- Added EnderIO Vat recipe to turn XP shards into liquid XP [#34]
+
 ## 1.10.2-1.0.0
 
 ### Features
