@@ -1,4 +1,4 @@
-## 1.10.2-1.1.0 (To Be Released)
+## 1.10.2-1.1.0
 
 ### Features
 - Added support for Charged Creepers [#98]
