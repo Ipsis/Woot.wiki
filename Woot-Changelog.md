@@ -3,7 +3,7 @@
 ### Features
 - Added support for Charged Creepers [#98]
 - Added EnderIO Vat recipe to turn XP shards into liquid XP [#34]
-- Added Blood Magic support - Ritual Of The Infernal Machine as an alternative to the Well Of Suffering, which will cause the factory to output Life Essence. You have to reached a level in Blood Magic that would allow you to create the Well Of Suffering ritual. This support does NOT allow you to bypass any of the normal Blood Magic progression.
+- Added Blood Magic support, if that mod is installed - Ritual Of The Infernal Machine as an alternative to the Well Of Suffering, which will cause the factory to output Life Essence. You have to reached a level in Blood Magic that would allow you to create the Well Of Suffering ritual. This support does NOT allow you to bypass any of the normal Blood Magic progression. [#81]
 
 ## 1.10.2-1.0.0
 
