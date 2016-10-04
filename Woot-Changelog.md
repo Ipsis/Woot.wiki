@@ -1,3 +1,16 @@
+## 1.10.2-1.2.0
+
+### Features
+- Make config file mob names case insensitive [#110]
+- Added decapitate enchant for vanilla head drops [#108]
+- Mob controller can be cleared in a crafting table [#102]
+- Support the Elder Guardian [#101]
+
+### Bugs
+- Fix pickup of drops from the LootBag mod [#109]
+- XP II Upgrade now gives the correct XP boost [#103]
+- Set Wither Skeleton to the correct tier [#110]
+
 ## 1.10.2-1.1.0
 
 ### Features
