@@ -1,3 +1,9 @@
+## 1.10.2-1.2.1
+
+### Features
+- Ritual Of The Infernal Machine now fills tank or Altar
+- Ritual Of The Infernal Machine now has the same distance to factory and distance to Altar of the Well Of Suffering
+
 ## 1.10.2-1.2.0
 
 ### Features
