@@ -4,12 +4,12 @@
 - TOP will now display drops and drop chance when in extended view on the factory block [#112]
 - Randomize damage values on dropped loot [#115]
 - Extend mob blacklisting/whitelisting to cover factory block [#117]
--- Previously this only applied when capturing the mob
+    - Previously this only applied when capturing the mob
 
 ### Fixes
 - Blacklist Cyberware mobs [#113]
--- Not all the mob drops where happening due to [#114] and the way that the two mods interact.
--- I decided to blacklist the mod, as Flaxbeard intends people to fight mobs to progress in his mod.
+    - Not all the mob drops where happening due to [#114] and the way that the two mods interact.
+    - I decided to blacklist the mod, as Flaxbeard intends people to fight mobs to progress in his mod.
 - Call doSpecialSpawn when learning mob kills to allows mods to add special spawn mechanics [#114]
 
 ## 1.10.2-1.2.1
