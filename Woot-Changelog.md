@@ -1,4 +1,4 @@
-## 1.10.2-1.2.2 (Not Yet Released)
+## 1.10.2-1.2.2
 
 ### Features
 - TOP will now display drops and drop chance when in extended view on the factory block [#112]
