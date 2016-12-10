@@ -11,6 +11,8 @@
     - Not all the mob drops where happening due to [#114] and the way that the two mods interact.
     - I decided to blacklist the mod, as Flaxbeard intends people to fight mobs to progress in his mod.
 - Call doSpecialSpawn when learning mob kills to allows mods to add special spawn mechanics [#114]
+- Books using enchanted books are now more flexible with book nbt [#119]
+- Fixed logging crashing when a path with '%' was being logged as a string [#121]
 
 ## 1.10.2-1.2.1
 
