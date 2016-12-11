@@ -1,3 +1,9 @@
+## 1.10.2-1.2.3
+
+### Fixes
+- Fix inventory code so ALL loot is put into the inventories [#124]
+- Fix crash on startup when TOP was not installed [#125]
+
 ## 1.10.2-1.2.2
 
 ### Features
