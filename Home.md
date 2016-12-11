@@ -12,6 +12,7 @@ You can apply upgrades to the factory to increase spawn rate, add looting etc.
 # Mod Spotlight
 * [Spotlight by RG_Sha](https://www.youtube.com/watch?v=yc1PknjbZtU&feature=youtu.be)
 * [Spotlight by TheLokyTube](https://www.youtube.com/watch?v=_i5K2YWyjqU)
+* [Spotlight by WiredBoy27](https://www.youtube.com/watch?v=sJ7sMUa9-4k)
 
 # Technical Information
 The factory is a multiblock. However only the Mob Factory block is a ticking tile entity. All structure formation checking is driven via events, not tick checking.
