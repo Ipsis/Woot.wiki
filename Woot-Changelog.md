@@ -1,3 +1,8 @@
+## 1.10.2-1.2.4 - To be released
+
+### Fixes
+- Fix hidden simple recipes for upgrade [#126]
+
 ## 1.10.2-1.2.3
 
 ### Fixes
