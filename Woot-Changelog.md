@@ -1,7 +1,8 @@
-## 1.10.2-1.2.4 - To be released
+## 1.10.2-1.2.4
 
 ### Fixes
 - Fix hidden simple recipes for upgrade [#126]
+- Add internal blacklist for nbt based drops [#127]
 
 ## 1.10.2-1.2.3
 
