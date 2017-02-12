@@ -1,3 +1,10 @@
+## 1.11.2-0.1.0 (alpha)
+
+### Features
+- First 1.11.2 release
+- Equivalent to 1.10.2-1.2.5 features
+- No BloodMagic support at present
+
 ## 1.10.2-1.2.5
 
 ### Features
