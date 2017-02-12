@@ -1,3 +1,15 @@
+## 1.10.2-1.2.5 (To Be Released)
+
+### Features
+- Added tooltips to extender and proxy [#133]
+- Guide block now displays textures [#132]
+- Clearer docs in manual for BloodMagic support [#131]
+- Better blacklisting of items and mods [#129]
+- Uses Forge power API [#104]
+
+### Fixes
+- Now allows >32000RF/tick internal power usage [#135]
+
 ## 1.10.2-1.2.4
 
 ### Fixes
