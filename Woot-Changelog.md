@@ -1,12 +1,10 @@
 ## 1.11.2-0.1.0 (alpha)
-
 ### Features
 - First 1.11.2 release
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
 ## 1.10.2-1.2.5
-
 ### Features
 - Added tooltips to extender and proxy [#133]
 - Guide block now displays textures [#132]
@@ -18,19 +16,16 @@
 - Now allows >32000RF/tick internal power usage [#135]
 
 ## 1.10.2-1.2.4
-
 ### Fixes
 - Fix hidden simple recipes for upgrade [#126]
 - Add internal blacklist for nbt based drops [#127]
 
 ## 1.10.2-1.2.3
-
 ### Fixes
 - Fix inventory code so ALL loot is put into the inventories [#124]
 - Fix crash on startup when TOP was not installed [#125]
 
 ## 1.10.2-1.2.2
-
 ### Features
 - TOP will now display drops and drop chance when in extended view on the factory block [#112]
 - Randomize damage values on dropped loot [#115]
@@ -46,13 +41,11 @@
 - Fixed logging crashing when a path with '%' was being logged as a string [#121]
 
 ## 1.10.2-1.2.1
-
 ### Features
 - Ritual Of The Infernal Machine now fills tank or Altar
 - Ritual Of The Infernal Machine now has the same distance to factory and distance to Altar of the Well Of Suffering
 
 ## 1.10.2-1.2.0
-
 ### Features
 - Make config file mob names case insensitive [#110]
 - Added decapitate enchant for vanilla head drops [#108]
@@ -65,14 +58,12 @@
 - Set Wither Skeleton to the correct tier [#110]
 
 ## 1.10.2-1.1.0
-
 ### Features
 - Added support for Charged Creepers [#98]
 - Added EnderIO Vat recipe to turn XP shards into liquid XP [#34]
 - Added Blood Magic support, if that mod is installed - Ritual Of The Infernal Machine as an alternative to the Well Of Suffering, which will cause the factory to output Life Essence. You have to reached a level in Blood Magic that would allow you to create the Well Of Suffering ritual. This support does NOT allow you to bypass any of the normal Blood Magic progression. [#81]
 
 ## 1.10.2-1.0.0
-
 ### Features
 - Proxy now accepts redstone signal [#97]
 - New recipe for changing structure block to casing [#91]
