@@ -1,4 +1,4 @@
-## 1.10.2-1.2.5 (To Be Released)
+## 1.10.2-1.2.5
 
 ### Features
 - Added tooltips to extender and proxy [#133]
