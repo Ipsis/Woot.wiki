@@ -1,3 +1,7 @@
+## 1.11.2-0.1.1 (alpha)
+### Fixes
+- Fix energy capability reporting [#141]
+
 ## 1.11.2-0.1.0 (alpha)
 ### Features
 - First 1.11.2 release
