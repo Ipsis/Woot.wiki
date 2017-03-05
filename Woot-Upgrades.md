@@ -82,6 +82,7 @@ If Blood Magic is installed then you can use the Ritual Of The Infernal Machine 
 * generate Life Essence in an altar
 
 This is available at the same point of time that the Well Of Suffering would be usable in Blood Magic.
+The ritual can be used with any tier of factory.
 
 The ritual rules are the same as the Well Of Suffering
 * Altar needs to be within a 10x10x10 area centered on the Master Ritual Stone
