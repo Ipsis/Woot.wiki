@@ -87,4 +87,4 @@ The ritual rules are the same as the Well Of Suffering
 * Altar needs to be within a 10x10x10 area centered on the Master Ritual Stone
 * Factory Controller needs to be within a 10x10x10 area centered on the Master Ritual Stone
 
-[Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/blood_magic.png)
+![Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/blood_magic.png)
