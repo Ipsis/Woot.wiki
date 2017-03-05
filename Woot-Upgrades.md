@@ -74,3 +74,16 @@ Increase the efficiency of factory, therefore reducing the RF cost.
 |I   |80     |15        |
 |II  |160    |25        |
 |III |240    |30        |
+
+## Blood Magic
+
+If Blood Magic is installed then you can use the Ritual Of The Infernal Machine to
+* generate Life Essence in a tank
+* generate Life Essence in an altar
+
+This is available at the same point of time that the Well Of Suffering would be usable in Blood Magic.
+
+The ritual rules are the same as the Well Of Suffering
+* Altar needs to be within a 10x10x10 area centered on the Master Ritual Stone
+* Factory Controller needs to be within a 10x10x10 area centered on the Master Ritual Stone
+
