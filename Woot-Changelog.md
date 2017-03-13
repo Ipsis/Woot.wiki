@@ -8,6 +8,10 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
+## 1.10.2-1.2.6 (To do)
+### Fixes
+- Fix energy capability reporting [#149] - yes I forgot to backport the fix
+
 ## 1.10.2-1.2.5
 ### Features
 - Added tooltips to extender and proxy [#133]
