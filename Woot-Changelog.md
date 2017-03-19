@@ -8,7 +8,20 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
-## 1.10.2-1.2.6 (To do)
+## 1.10.2-1.2.7
+### Features
+- Blacklist some mobs that don't work well with the loot learning mechanics (thanks to JaSpr)
+    - ArsMagica2 - Dryad
+    - AbyssalCraft - Lesser Dread Beast, Greather Dread Spawn, Chagaroth
+    - Draconic Evolution - Chaos Guardian
+- Blacklist some mobs that are a bit cheaty to allow to farm in the factory
+    - AbyssalCraft - Shadow Boss, Jzahar
+    - Roots - Sprite Guardian
+
+### Fixes
+- Fix potential crash on startup where loot.json exists but is empty  [#153]
+
+## 1.10.2-1.2.6
 ### Fixes
 - Fix energy capability reporting [#149] - yes I forgot to backport the fix
 
