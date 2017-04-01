@@ -8,6 +8,21 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
+## 1.10.2-1.3.0 (In Testing)
+### Features
+- Ender Dragon now supported. Default drops are for vanilla and Draconic Evolution. [#48, #144, #148]
+  - Drops and spawn/death values fully configurable in config file
+- Spawn progress now shown in TOP. Will turn red at 100% if not enough power provided in time [#118]
+- Added config control for the internal power buffer of the factory [#142]
+- Blacklisted Botania to respect the progression built into that mod [#137]
+- Recipes updated to allow AE crafting [#138]
+- Learning loot box now moved to just under built height, no bedrock restriction [#172]
+- Changed Dye->Die as I cannot spell [#156]
+
+### Fixes
+- Loot box exploit fixed [#146]
+- Blacklisted WitherCrumbs to stop crash [#140]
+
 ## 1.10.2-1.2.7
 ### Features
 - Blacklist some mobs that don't work well with the loot learning mechanics (thanks to JaSpr)
