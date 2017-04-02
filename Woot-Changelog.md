@@ -8,7 +8,7 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
-## 1.10.2-1.3.0 (In Testing)
+## 1.10.2-1.3.0
 ### Features
 - Ender Dragon now supported. Default drops are for vanilla and Draconic Evolution. [#48, #144, #148]
   - Drops and spawn/death values fully configurable in config file
