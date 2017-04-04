@@ -8,6 +8,13 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
+## 1.10.2-1.3.1
+### Features
+- Chinese/ Chinese Taiwan translations by useenzhekoay
+
+### Fixes
+- Fix bounding box error [#182]
+
 ## 1.10.2-1.3.0
 ### Features
 - Ender Dragon now supported. Default drops are for vanilla and Draconic Evolution. [#48, #144, #148]
