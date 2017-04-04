@@ -9,6 +9,10 @@
 - No BloodMagic support at present
 
 ## 1.10.2-1.3.1
+
+Due to a really stupid mistake on my part with bounding boxes, you may be getting strange loot from your factories.
+If you have been using 1.10.2-1.3.0 and this is happening, then run "/woot flush all" to reset the loot information.
+
 ### Features
 - Chinese/ Chinese Taiwan translations by useenzhekoay
 
