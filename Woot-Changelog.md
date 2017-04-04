@@ -13,7 +13,7 @@
 - Chinese/ Chinese Taiwan translations by useenzhekoay
 
 ### Fixes
-- Fix bounding box error [#182]
+- Fix bounding box error [#182] - really important!
 
 ## 1.10.2-1.3.0
 ### Features
