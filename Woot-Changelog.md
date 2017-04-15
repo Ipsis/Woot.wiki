@@ -15,6 +15,8 @@ The configuration file(s) for this mod have been moved to config/woot/
 
 ### Features
 - Allow specifying of item/fluid per mob spawned [#150]
+  - If items are required then they must be in a chest above the mob controller
+  - If fluid it required then it must be in a tank above the mob controller
 
 ### Fixes
 - Respect the Ender Dragon drop chances [#196] - thanks dogboy21!
