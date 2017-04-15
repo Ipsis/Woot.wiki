@@ -29,7 +29,7 @@ For example the json below defines the following:
     * Efficiency upgrade can change the item count
     * Each spider spawned requires 100mb of Liquid Sunshine
 
-`
+```
 [
   {
     "mob": "Woot:none:Sheep",
@@ -58,7 +58,7 @@ For example the json below defines the following:
     ]
   }
 ]
-`
+```
 
 ## globalDropBlacklist
 
