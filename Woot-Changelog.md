@@ -8,6 +8,20 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
+## 1.10.2-1.4.0-alpha0
+
+This is an ALPHA build of this release, as this included the new configurable spawn requirement functionality.
+The configuration file(s) for this mod have been moved to config/woot/
+
+### Features
+- Allow specifying of item/fluid per mob spawned [#150]
+
+### Fixes
+- Respect the Ender Dragon drop chances [#196] - thanks dogboy21!
+- Fix translations  [#183][#184]
+- Acceleration wands will no longer speed up the factory [#160]
+- Small tweak to Blood Magic support to help filling the Altar/tanks [#162]
+
 ## 1.10.2-1.3.1
 
 Due to a really stupid mistake on my part with bounding boxes, you may be getting strange loot from your factories.
