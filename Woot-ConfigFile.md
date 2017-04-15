@@ -24,7 +24,7 @@ You can define for each mob:
 For example the json below defines the following:
 * For sheep
     * Efficiency upgrade can change the item count
-    * Each sheep spawned requires 4 eggs and 1 ? wool
+    * Each sheep spawned requires 4 eggs and 1 Yellow wool
 * For spider
     * Efficiency upgrade can change the item count
     * Each spider spawned requires 100mb of Liquid Sunshine
