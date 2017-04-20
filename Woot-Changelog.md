@@ -38,7 +38,8 @@ If you have been using 1.10.2-1.3.0 and this is happening, then run "/woot flush
 
 ## 1.10.2-1.3.0
 ### Features
-- Ender Dragon now supported. Default drops are for vanilla and Draconic Evolution. [#48, #144, #148]
+- Ender Dragon now supported and defaults to on via globalAllowEnderDragon=true
+  - Default drops are for vanilla and Draconic Evolution. [#48, #144, #148]
   - Drops and spawn/death values fully configurable in config file
 - Spawn progress now shown in TOP. Will turn red at 100% if not enough power provided in time [#118]
 - Added config control for the internal power buffer of the factory [#142]
