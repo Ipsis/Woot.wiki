@@ -8,10 +8,10 @@
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
-## 1.10.2-1.4.0-alpha0
+## 1.10.2-1.4.0
 
-This is an ALPHA build of this release, as this included the new configurable spawn requirement functionality.
-The configuration file(s) for this mod have been moved to config/woot/
+NOTE: The configuration file(s) for this mod have been moved to config/woot/
+This is to allow for the creation of the extra config/woot/woot_spawnreq.json file.
 
 ### Features
 - Allow specifying of item/fluid per mob spawned [#150]
