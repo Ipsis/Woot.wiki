@@ -11,7 +11,7 @@ eg. Woot:none:Zombie, Woot:none:WitherBoss, Woot:Wither:Skeleton
 
 You can see which name maps to which mob by using the prism and the internal Woot mob name will be shown in chat.
 
-## Extra Spawn Requirements - TBD
+## Extra Spawn Requirements
 
 It is possible to do define extra item and fluid requirements to allow a mob to be spawned, be defining them in a json file. By default the mod has no extra configuration.
 
