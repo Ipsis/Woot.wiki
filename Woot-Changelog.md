@@ -12,6 +12,7 @@
 
 NOTE: The configuration file(s) for this mod have been moved to config/woot/
 This is to allow for the creation of the extra config/woot/woot_spawnreq.json file.
+See https://github.com/Ipsis/Woot/wiki/Woot-ConfigFile for more information.
 
 ### Features
 - Allow specifying of item/fluid per mob spawned [#150]
