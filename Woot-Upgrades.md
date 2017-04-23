@@ -93,3 +93,5 @@ The ritual rules are the same as the Well Of Suffering
 * Main Factory Block must be in a horizontal radius of 10 blocks and a vertical radius of 10 blocks.
 
 ![Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/blood_magic.png)
+![Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/bm_altar.png)
+![Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/bm_tank.png)
