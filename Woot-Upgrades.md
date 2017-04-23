@@ -79,13 +79,17 @@ Increase the efficiency of factory, therefore reducing the RF cost.
 
 If Blood Magic is installed then you can use the Ritual Of The Infernal Machine to
 * generate Life Essence in a tank
-* generate Life Essence in an altar
+* generate Life Essence in an Altar
 
 This is available at the same point of time that the Well Of Suffering would be usable in Blood Magic.
 The ritual can be used with any tier of factory.
 
+If you only want to fill a tank, then you just need the Ritual, a factory and a Blood Magic soul network.
+If you want to fill the Altar, then you need the Ritual, a factory and the Altar.
+If you are filling the Altar, remember that it has an internal tank that needs to fill first.
+
 The ritual rules are the same as the Well Of Suffering
-* Altar needs to be within a 10x10x10 area centered on the Master Ritual Stone
-* Factory Controller needs to be within a 10x10x10 area centered on the Master Ritual Stone
+* Altar must be in a horizontal radius of 5 blocks and a vertical radius of 10 blocks
+* Main Factory Block must be in a horizontal radius of 10 blocks and a vertical radius of 10 blocks.
 
 ![Blood Magic Ritual](https://github.com/Ipsis/Woot/wiki/blood_magic.png)
