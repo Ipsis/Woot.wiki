@@ -36,6 +36,9 @@ See https://github.com/Ipsis/Woot/wiki/Woot-ConfigFile for more information.
 - Acceleration wands will no longer speed up the factory [#160]
 - Small tweak to Blood Magic support to help filling the Altar/tanks [#162]
 
+### Known Issues
+- Will not work if doDaylightCycle=false
+
 ## 1.10.2-1.3.1
 
 Due to a really stupid mistake on my part with bounding boxes, you may be getting strange loot from your factories.
