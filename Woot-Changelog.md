@@ -1,3 +1,13 @@
+## 1.11.2-0.2.0 (alpha)
+Note: This uses a slight different way (experimental) of determining mob types. Previous prisms and programmed mob controller may not work correctly.
+
+### Fixes
+- No Wither spawning [#187]
+
+### Features
+- Feature parity with 1.10.2-1.4.0
+- Enabled Blood Magic support
+
 ## 1.11.2-0.1.1 (alpha)
 ### Fixes
 - Fix energy capability reporting [#141]
