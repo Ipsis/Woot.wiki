@@ -18,14 +18,14 @@ Note: This uses a slight different way (experimental) of determining mob types. 
 - Equivalent to 1.10.2-1.2.5 features
 - No BloodMagic support at present
 
-## 1.10.2-1.4.1 (To be released)
+## 1.10.2-1.4.1
 
 ### Features
 - New config option to fully disable XP generation [#207]
 - Sneak use XP shards to use full stack [#215]
 
 ### Fixes
-- Black Natura Nether Spiders [#210]
+- Blacklist Natura Nether Spiders [#210]
 - Fix use of default values instead of user values for some config settings [#214]
 - Fix doDaylightCycle false [#218]
 
