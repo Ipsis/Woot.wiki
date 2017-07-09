@@ -1,3 +1,12 @@
+## 1.11.2-0.3.0 (alpha)
+### Fixes
+ - doDaylightCycle false now works (ported from 1.10.2 version)
+ - fixed config mod names [#188]
+ - use the new Dragon name [#216]
+ - ignore incorrectly registered mobs [#219]
+ - blacklist Blood Magic daemon wills [#221]
+ - force Ender Dragon prism creation [#216]
+
 ## 1.11.2-0.2.0 (alpha)
 Note: This uses a slight different way (experimental) of determining mob types. Previous prisms and programmed mob controller may not work correctly.
 
