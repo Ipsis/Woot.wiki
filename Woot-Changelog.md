@@ -1,3 +1,7 @@
+## 1.11.2-1.0.0
+### Fixes
+ - fix itemstack checks against null [#243]
+
 ## 1.11.2-0.3.0 (alpha)
 ### Fixes
  - doDaylightCycle false now works (ported from 1.10.2 version)
