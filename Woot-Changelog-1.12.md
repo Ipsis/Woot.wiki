@@ -6,4 +6,5 @@
 
 # 1.12.2-0.0.1 (alpha)
 ## Features
-* First release for 1.12
+* Rewrite for 1.12
+* Guide-API based book - because it is far nicer than I could ever do
