@@ -18,5 +18,6 @@
 * [Commands](Woot-Commands)
 
 **Changelogs**
+* [Changelog 1.12](Woot-Changelog-1.12)
 * [Changelog](Woot-Changelog)
 * [Changelog 1.9](Woot-Changelog-1.9)
