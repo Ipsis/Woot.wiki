@@ -1,5 +1,5 @@
 # 1.12.2-0.0.3 (alpha)
-This release 
+This release fixes recipe json issues and it is recommended to use at least Forge 14.23.1.2554
 ## Features
 * [#263] zh_CN translation by forestbat
 * [#250] Right click factory heart to show config
