@@ -1,6 +1,6 @@
 # 1.12.2-next (to be released)
 ## Features
-* [####] New block textures - not really a feature, more an assault on your eyes
+* [#158] New block textures - not really a feature, more an assault on your eyes
 * [####] Internally blacklisted incompatible Twilight Forest bosses, Forestry bees
 * [####] Externally blacklisted Twilight Forest bosses
 * [####] Wither and EnderDragon now have base3 cost scaling with mass upgrades
