@@ -1,4 +1,4 @@
-# 1.12.2-next (to be released)
+# 1.12.2-0.0.4 (beta)
 ## Features
 * [#158] New block textures - not really a feature, more an assault on your eyes
 * [####] Internally blacklisted incompatible Twilight Forest bosses, Forestry bees
@@ -6,11 +6,14 @@
 * [####] Wither and EnderDragon now have base3 cost scaling with mass upgrades
 * [#276] Swapped to using mob health to determine power cost and tier
 * [#272] Power cost for the mass upgrade can now have a per-mob scaling factor (eg. linear, base2, base3)
+* [####] Rate upgrades now ran at 20%, 50%, 75%
+* [####] Wither and EnderDragon now have same spawn unit cost
 
 ## Fixes
 * [####] Correct power per tick used for factory tier
 * [#271] Fixed power per tick costs for xp upgrade
 * [#277] Fix cell recipes that use enchanted books as they are using the wrong nbt
+* [#278] Reduce power cost of efficiency upgrades to they actually reduce the running cost
 
 
 # 1.12.2-0.0.3 (alpha)
