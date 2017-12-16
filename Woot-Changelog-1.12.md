@@ -1,4 +1,4 @@
-# 1.12.2-0.0.4 (beta)
+# 1.12.2-0.0.4 (beta) TO BE RELEASED
 ## Features
 * [#158] New block textures - not really a feature, more an assault on your eyes
 * [####] Internally blacklisted incompatible Twilight Forest bosses, Forestry bees
