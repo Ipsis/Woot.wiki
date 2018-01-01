@@ -1,5 +1,3 @@
-# Woot Configuration (woot.cfg)
-
 The main configuration file to specify default values.
 
 ### Client Category
