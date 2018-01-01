@@ -2,14 +2,18 @@
 
 ## Tracing
 To enable the power calculation debug:
+
 /woot dev debug powercalc
+
 To disable the power calculation debug:
+
 /woot dev debug !powercalc
 
 ## Configuration
 There are various configuration values that can be changed. These can be set on a global basis or configuration on a per-mob basis.
 
 Global values are set in woot.cfg.
+
 Per-mob values are set in factory_config.json.
 
 ## Calculation
