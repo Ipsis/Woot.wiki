@@ -4,6 +4,7 @@
 * [#293] Add liquid ingredient support
 * [#292] Add read-only gui to the factory
 * [####] Moved detailed information into TOP extended display
+* [#199] Add loot learning dimension Tartarus
 
 ## Fixes
 * [#286] Fixed recipes to be more flexible when matching enchanted books
