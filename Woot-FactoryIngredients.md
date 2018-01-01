@@ -7,22 +7,23 @@ Allows you to specify items and fluids that must be 'fed' to the factory via the
     {
         "mobName": "minecraft:wither",
         "efficiency": true,
-        "items: [
+        "items": [
             {
                 "item": "minecraft:soul_sand",
-                "count: 4,
+                "count": 4,
             }       ,
             { 
                 "item": "minecraft:skull",
                 "data": 1,
                 "count": 3
             }
-        ]
+        ],
+        "fluids": []
     },
     {
         "mobName": "minecraft:blaze",
         "efficiency": false,
-        "items: [
+        "items": [
             { 
                 "item": "minecraft:end_crystal",
                 "data": 1
@@ -47,4 +48,3 @@ In the above example:
 
 * Each Wither spawned needs 4 Soul Sand and 3 Wither Skeleton skulls
 * Each Blaze spawned needs 1 End Crystal and 100mb of Lava
-
