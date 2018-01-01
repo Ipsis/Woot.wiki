@@ -2,6 +2,7 @@
 * [Home](Home)
 * [Curse Downloads](https://minecraft.curseforge.com/projects/woot/files)
 * [Minecraft Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2659457-woot-the-alternative-mob-factory)
+* [Power Calculation 1.12](Woot-PowerCalc)
 
 **Blocks**
 * [Factory](Woot-FactoryBlocks)
