@@ -70,6 +70,7 @@ As the mob cost gets larger, applying a mass upgrade can get very expensive on a
 # Final Calculation
 
 TotalPower = factoryCost + upgradeCost
+
 TotalPower -= efficiency upgrade saving percentage
 
 FinalSpawnTick = spawn ticks - rate upgrade
