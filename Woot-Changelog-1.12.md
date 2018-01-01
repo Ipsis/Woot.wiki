@@ -1,3 +1,13 @@
+# 1.12.2-0.0.5 (beta) - next release
+## Features
+* [#283] Add strict power option - default off
+* [#293] Add liquid ingredient support
+* [#292] Add read-only gui to the factory
+* [####] Moved detailed information into TOP extended display
+
+## Fixes
+* [#286] Fixed recipes to be more flexible when matching enchanted books
+
 # 1.12.2-0.0.4 (beta)
 ## Features
 * [#158] New block textures - not really a feature, more an assault on your eyes
