@@ -4,14 +4,15 @@
 This release removes the spawn box from the normal dimensions.
 
 This was needed as a small number of mods drop items directly in the world, rather than let Forge handle the actual spawning.
+
 This meant than when Woot was fake spawning the mobs to learn their drops, those specific items could spawn in world until the learning process was finished. To contain this and learn those drops, a spawn box was created a world height from barrier blocks. The items would spawn there and Woot could hoover them up. This worked 99% of the time, but was not the best solution.
 
 In this release a new dimension is created (Tartarus). It basically consist of one chunk (chunk 0,0) and lots of spawn boxes, which are allocated to the factories as needed. There is no way - aside from cheating - for the player to get to that dimension. 
 
 So the warning is: 
-I've added dimension code.
-I've tested under single and multiplayer and it seems to be fine.
-There could well be bugs, where I have not implemented the dimension correctly.
+* I've added dimension code.
+* I've tested under single and multiplayer and it seems to be fine.
+* There could well be bugs, where I have not implemented the dimension correctly.
 
 ## Features
 * [#283] Add strict power option - default off
