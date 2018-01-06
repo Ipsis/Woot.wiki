@@ -18,8 +18,9 @@ So the warning is:
 * [#283] Add strict power option - default off
 * [#293] Add liquid ingredient support
 * [#292] Add read-only gui to the factory
-* [####] Moved detailed information into TOP extended display
 * [#199] Add loot learning dimension Tartarus - config option supported to change the dimension id
+* [####] Moved detailed information into TOP extended display
+* [####] Grouped the configuration items to be clearer in the main woot.cfg file
 
 ## Fixes
 * [#286] Fixed recipes to be more flexible when matching enchanted books
