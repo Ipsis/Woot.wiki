@@ -1,3 +1,8 @@
+# 1.12.2-0.0.6 (beta)
+
+## Fixes
+* [#297] Fix crash when activating unformed factory
+
 # 1.12.2-0.0.5 (beta)
 
 # Important Warning
