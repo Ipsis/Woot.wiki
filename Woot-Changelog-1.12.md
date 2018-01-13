@@ -1,3 +1,22 @@
+# 1.12.2-0.0.7 (beta)
+
+## Features
+* Add vanilla crafting option for most anvil recipes (allowAnvilVanillaCrafting)
+
+So I've added an option to allow people to use vanilla crafting recipes for the
+repetitive parts of the anvil crafting. These recipes basically use the hammer and a die and return
+you the same output as the anvil would. The die is not used up by the crafting process.
+You will still need the anvil to create the dies and the mob controller block.
+Both the anvil and vanilla recipes create the same amount of items per craft.
+
+If you are happy automating the anvil crafting, then continue on your way, you will see
+no difference. It you find it grindy and complicated to automate, then you now have 
+the option to turn on these extra crafting options.
+
+Enabled this option adds vanilla crafting recipes and still supports the anvil recipes.
+
+By default this option is disabled.
+
 # 1.12.2-0.0.6 (beta)
 
 ## Fixes
