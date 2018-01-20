@@ -9,6 +9,9 @@ The basic idea is that you create the factory structure, then supply it with eno
 
 You can apply upgrades to the factory to increase spawn rate, add looting etc.
 
+# 1.12 Guides
+* [Factory Build Guide by Ffungo on Reddit](https://imgur.com/a/wCaim)
+
 # Mod Spotlight
 * [Spotlight by RG_Sha](https://www.youtube.com/watch?v=yc1PknjbZtU&feature=youtu.be)
 * [Spotlight by TheLokyTube](https://www.youtube.com/watch?v=_i5K2YWyjqU)
