@@ -1,8 +1,8 @@
-# 1.12.2-0.0.8 (beta) TO BE RELEASED
+# 1.12.2-0.0.8 (beta)
 
 ## Features
 * [#306] Add a Woot mod book to point at the Guide-API book
-* [#308] Add staged display of the structure via the guide block
+* [#308] Add staged display of the structure via the guide block (shift right-click)
 
 ## Fixes
 * [#300] Handle factory split across chunk building correctly on chunk load
