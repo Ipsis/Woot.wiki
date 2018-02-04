@@ -2,6 +2,7 @@
 
 ## Features
 * [#310] Add textual color names to the structure blocks that match the simple layout colors
+* [----] Added more helpful structure validation messages
 * [----] Add some images to the manual for the structure
 * [----] Rewrote the factory glue logic and the structure scanning
 * [----] Move away from deprecated JEI BlankModPlugin->IModPlugin
