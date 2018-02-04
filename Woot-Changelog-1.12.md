@@ -1,10 +1,10 @@
 # 1.12.2-0.0.9 (beta) - TO BE RELEASED
 
 ## Features
-# [#310] Add textual color names to the structure blocks that match the simple layout colors
-# [----] Add some images to the manual for the structure
-# [----] Rewrote the factory glue logic and the structure scanning
-# [----] Move away from deprecated JEI BlankModPlugin->IModPlugin
+* [#310] Add textual color names to the structure blocks that match the simple layout colors
+* [----] Add some images to the manual for the structure
+* [----] Rewrote the factory glue logic and the structure scanning
+* [----] Move away from deprecated JEI BlankModPlugin->IModPlugin
 
 # 1.12.2-0.0.8 (beta)
 
