@@ -1,4 +1,4 @@
-# 1.12.2-0.0.9 (beta) - TO BE RELEASED
+# 1.12.2-0.0.9 (beta)
 
 ## Features
 * [#310] Add textual color names to the structure blocks that match the simple layout colors
