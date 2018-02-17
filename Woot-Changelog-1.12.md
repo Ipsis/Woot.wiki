@@ -1,3 +1,9 @@
+# 1.12.2-1.0.0 (TO BE RELEASED)
+
+## Features
+* [#314] Support allowXpGeneration=false to disable recipes for XP upgrades
+* [#294] Support default spawn ingredients
+
 # 1.12.2-0.0.9 (beta)
 
 ## Features
