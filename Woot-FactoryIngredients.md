@@ -1,8 +1,24 @@
 # Woot Configuration (factory_ingredients.json)
 
 Allows you to specify items and fluids that must be 'fed' to the factory via the Importer to spawn a single mob.
+You do NOT have to specify default in which case there will be no default ingredients.
 
 ```json
+"default": {
+  "efficiency": true,
+  "items": [
+    {
+      "item": "minecraft:soul_sand",
+      "count": 1
+    }
+  ],
+  "fluids": [
+    {
+      "fluid": "water",
+      "mb": 1000
+    }
+  ]
+},
 "ingredients": [
     {
         "mobName": "minecraft:wither",
@@ -46,5 +62,6 @@ Allows you to specify items and fluids that must be 'fed' to the factory via the
 
 In the above example:
 
+* By default each mob requires 1 Soul Sand and 1000mb of Water
 * Each Wither spawned needs 4 Soul Sand and 3 Wither Skeleton skulls
-* Each Blaze spawned needs 1 End Crystal and 100mb of Lava
+* Each Blaze spawned needs 1 End Crystal and 1000mb of Lava
