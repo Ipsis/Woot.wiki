@@ -13,7 +13,7 @@ The main configuration file to specify default values.
 | Config | Description |
 | ------ | ----------- |
 | allowAnvilVanillaCrafting | Add vanilla crafting recipes for some anvil recipes
-| allowXpGeneration | Not implemented |
+| allowXpGeneration | false=disable recipes for XP upgrades |
 | deathXp | N/A
 | factoryTier | N/A 
 | killCount | The default number of mobs to kill to program the Ender Shard.
