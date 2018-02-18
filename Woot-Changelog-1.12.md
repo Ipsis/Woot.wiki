@@ -1,4 +1,4 @@
-# 1.12.2-0.0.10 (TO BE RELEASED)
+# 1.12.2-0.0.10 (beta)
 
 ## Features
 * [#316] Fix possible crash when factory forms without a remote section
