@@ -1,3 +1,7 @@
+# 1.12.2-1.0.0 (To be released)
+* [#321] Fix incorrect block counts in the manual
+* [#319] Add Chaos Dragon support (remove using blacklist)
+
 # 1.12.2-0.0.10 (beta)
 
 ## Features
