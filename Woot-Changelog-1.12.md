@@ -1,7 +1,13 @@
 # 1.12.2-1.0.0 (To be released)
 * [#322] Add redstone control information to the manual
 * [#321] Fix incorrect block counts in the manual
-* [#319] Add Chaos Dragon support (remove using blacklist)
+* [#319] Add Chaos Guardian support.
+
+Yes, I've added the Chaos Guardian. Turn it off with the blacklist if you do not want it.
+Default drops are 1 Chaos Shard (10/20/30/40%), 1 Dragon Heart (10/20/33/66%), 50 Draconium Dust (10/15/20/25%)
+Requires an Awakened Core to spawn.
+Configure it as you wish for your modpack.
+
 
 # 1.12.2-0.0.10 (beta)
 
