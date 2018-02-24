@@ -1,4 +1,4 @@
-# 1.12.2-1.0.0 (To be released)
+# 1.12.2-1.0.0
 * [#322] Add redstone control information to the manual
 * [#321] Fix incorrect block counts in the manual
 * [#319] Add Chaos Guardian support.
