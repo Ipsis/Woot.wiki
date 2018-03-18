@@ -1,6 +1,6 @@
 # 1.12.2-1.0.1
 ### Fixes
-* [#329] Fix missing sneak click consume shard stack feature
+* [#329] Fix missing sneak-click consume xp shard stack feature
 * [#335] Fix power calc exceeding Integer.MAX_VALUE if you set high power costs
 
 ### Features
