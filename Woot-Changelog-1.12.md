@@ -1,3 +1,11 @@
+# 1.12.2-1.0.1
+### Fixes
+* [#329] Fix missing sneak click consume shard stack feature
+* [#335] Fix power calc exceeding Integer.MAX_VALUE if you set high power costs
+
+### Features
+* [----] Added de_DE.lang from Thalaan
+
 # 1.12.2-1.0.0
 * [#322] Add redstone control information to the manual
 * [#321] Fix incorrect block counts in the manual
