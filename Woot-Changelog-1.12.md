@@ -1,3 +1,14 @@
+# 1.12.2-1.1.0 [TO BE RELEASED]
+### Fixes
+* [#335] Fixed processing finish issues with very large power usage
+* [#338] Respect stack size when generating items from the anvil
+
+### Features
+* [#337] Allow clear of Ender Shards in crafting table
+* [#335] Added support for recipes up to Long.MAX_VALUE total, Integer.MAX_VALUE per tick
+* [#331] Added a changelog to the manual
+* [#326] Add missing ingredients indicator to gui
+
 # 1.12.2-1.0.1
 ### Fixes
 * [#329] Fix missing sneak-click consume xp shard stack feature
