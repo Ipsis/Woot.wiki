@@ -1,4 +1,4 @@
-# 1.12.2-1.1.0 [TO BE RELEASED]
+# 1.12.2-1.1.0
 ### Fixes
 * [#335] Fixed processing finish issues with very large power usage
 * [#338] Respect stack size when generating items from the anvil
