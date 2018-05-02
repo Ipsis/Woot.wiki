@@ -1,3 +1,8 @@
+# 1.12.2-1.2.0 - TO BE RELEASED
+### Fixes
+* [#333] Added EvilCraft blood generation (allowBmLeAltar/allowBmLeTank - defaults to true)
+* [#315] Added two Blood Magic rituals for Life Essence generation (allowEcBlood - defaults to true)
+
 # 1.12.2-1.1.0
 ### Fixes
 * [#335] Fixed processing finish issues with very large power usage
