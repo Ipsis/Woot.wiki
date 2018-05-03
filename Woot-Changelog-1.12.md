@@ -1,3 +1,10 @@
+ # 1.12.2-1.2.2 (YET TO BE RELEASED)
+### Fixes
+* [----] Fix EnderIO XpShard->XpJuice
+
+### Features
+* [#351] Add TE Crucible XpShard->Essence Of Knowledge
+
 # 1.12.2-1.2.1
 ### Fixes
 * [#350] Only add BloodMagic/EvilCraft generators when the mods are loaded
