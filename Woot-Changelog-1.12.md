@@ -1,3 +1,7 @@
+# 1.12.2-1.2.1
+### Fixes
+* [#350] Only add BloodMagic/EvilCraft generators when the mods are loaded
+
 # 1.12.2-1.2.0
 ### Features
 * [#333] Added EvilCraft blood generation (allowBmLeAltar/allowBmLeTank - defaults to true)
