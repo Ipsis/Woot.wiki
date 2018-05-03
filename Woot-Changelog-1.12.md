@@ -1,6 +1,7 @@
  # 1.12.2-1.2.2 (YET TO BE RELEASED)
 ### Fixes
 * [----] Fix EnderIO XpShard->XpJuice
+* [----] Fix the mcmod.info file
 
 ### Features
 * [#351] Add TE Crucible XpShard->Essence Of Knowledge
