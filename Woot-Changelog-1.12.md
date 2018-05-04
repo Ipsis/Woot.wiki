@@ -1,10 +1,11 @@
- # 1.12.2-1.2.2 (YET TO BE RELEASED)
+ # 1.12.2-1.3.0 (YET TO BE RELEASED)
 ### Fixes
 * [----] Fix EnderIO XpShard->XpJuice
 * [----] Fix the mcmod.info file
 
 ### Features
 * [#351] Add TE Crucible XpShard->Essence Of Knowledge
+* [#352] Added tool to auto-build or upgrade a factory - The Intern
 
 # 1.12.2-1.2.1
 ### Fixes
