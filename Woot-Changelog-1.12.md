@@ -6,9 +6,10 @@
 * [----] Fix BloodMagic and EvilCraft power costs
 
 ### Features
+* [#359] Add Thaumcraft Wisp support
 * [#351] Add TE Crucible XpShard->Essence Of Knowledge
 * [#352] Added tool to auto-build or upgrade a factory - The Intern
-* [#359] Added BloodMagic ritual support for crystal growth
+* [#349] Added BloodMagic ritual support for crystal growth
 
 # 1.12.2-1.2.1
 ### Fixes
