@@ -1,5 +1,9 @@
  # 1.12.2-1.3.0 (YET TO BE RELEASED)
 ### Fixes
+* [#360] Filter out duplicate death messages from Ender Dragon
+* [#358] Fix Erebus compatibility
+* [#357] Fix generation of the EnderIO Enderman skull
+* [#356] Set correct slime size for Pink Slime from Industrial Foregoing
 * [#354] Fix HeadHunter enchant being processed incorrectly
 * [----] Fix EnderIO XpShard->XpJuice
 * [----] Fix the mcmod.info file
