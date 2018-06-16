@@ -1,4 +1,8 @@
- # 1.12.2-1.3.0
+# 1.12.2-1.3.1 (TO BE RELEASED)
+### Fixes
+* [#366] Fix anvil not cleaning up NBT ingredients
+
+# 1.12.2-1.3.0
 ### Fixes
 * [#360] Filter out duplicate death messages from Ender Dragon
 * [#358] Fix Erebus compatibility
