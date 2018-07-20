@@ -1,6 +1,6 @@
 # 1.12.2-1.4.0
 ### Fixes
-- [#369] Update Blood Magic to 2.3.0 to use new Ritual registration
+* [#369] Update Blood Magic to 2.3.0 to use new Ritual registration
 * [#366] Fix anvil not cleaning up NBT ingredients
 
 # 1.12.2-1.3.0
