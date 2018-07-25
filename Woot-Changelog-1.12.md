@@ -1,3 +1,10 @@
+# 1.12.2-1.4.1
+### Fixes
+* [#368] Fix crash with EnderIO IMC due to String.format floating point expansion
+
+### Features
+* [#368] Add option to disable Ender IO recipes
+
 # 1.12.2-1.4.0
 ### Fixes
 * [#369] Update Blood Magic to 2.3.0 to use new Ritual registration
