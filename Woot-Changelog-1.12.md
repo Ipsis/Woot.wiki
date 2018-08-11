@@ -1,3 +1,7 @@
+# 1.12.2-1.4.2
+### Fixes
+* [#375] Fix drop chances with multiple stack sizes
+
 # 1.12.2-1.4.1
 ### Fixes
 * [#368] Fix crash with EnderIO IMC due to String.format floating point expansion
