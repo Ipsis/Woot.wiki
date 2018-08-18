@@ -1,3 +1,8 @@
+# 1.12.2-1.4.3
+### Fixes
+* [#377] Add missing recipes for Blood Magic Crystal upgrades
+* [#378] Ignore LivingDeathEvent for FakePlayer
+
 # 1.12.2-1.4.2
 ### Fixes
 * [#375] Fix drop chances with multiple stack sizes
