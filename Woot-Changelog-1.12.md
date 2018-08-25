@@ -1,3 +1,10 @@
+# 1.12.2-1.4.4
+### Fixes
+* [#380] Add code to support the item blacklisting
+
+### Features
+* [#379] Add new config option to limit tier power to 1RF/tick (low power mode) - disabled by default
+
 # 1.12.2-1.4.3
 ### Fixes
 * [#377] Add missing recipes for Blood Magic Crystal upgrades
