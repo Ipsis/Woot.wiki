@@ -1,3 +1,7 @@
+# 1.12.2-1.4.5
+### Fixes
+* [#383] Ignore invalid drops picked up from Tartarus. This stops air drops appearing in the gui.
+
 # 1.12.2-1.4.4
 ### Fixes
 * [#380] Add code to support the item blacklisting
