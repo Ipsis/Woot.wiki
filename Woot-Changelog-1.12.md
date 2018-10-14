@@ -1,3 +1,10 @@
+# 1.12.2-1.4.6
+### Fixes
+- [#391] Fix exploit for Anvil recipe matching
+- [#392] Ensure all Woot commands have permission level 2
+- [#389] Fix anvil not dropping base item when broken
+- [----] Update way that controller drops when broken
+
 # 1.12.2-1.4.5
 ### Fixes
 * [#383] Ignore invalid drops picked up from Tartarus. This stops air drops appearing in the gui.
