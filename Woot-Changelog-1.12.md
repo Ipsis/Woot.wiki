@@ -1,3 +1,7 @@
+# 1.12.2-1.4.7
+### Fixes
+- [#384] Register Woot guide recipe as woot_guide. This fixes a conflict with Deep Mob Learning
+
 # 1.12.2-1.4.6
 ### Fixes
 - [#391] Fix exploit for Anvil recipe matching
