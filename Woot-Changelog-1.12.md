@@ -1,3 +1,8 @@
+# 1.12.2-1.4.8
+### Fixes
+- [#398] Fix /woot give and /woot flush permissions [hopefully]
+- [----] Fix anvil particle and B.M Crystal upgrade models [thanks joaoh1]
+
 # 1.12.2-1.4.7
 ### Fixes
 - [#384] Register Woot guide recipe as woot_guide. This fixes a conflict with Deep Mob Learning
