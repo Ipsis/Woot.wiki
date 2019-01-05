@@ -1,3 +1,13 @@
+# 1.12.2-1.4.9
+### Fixes
+- [----] Update guide to fix Guide Block -> Factory Layout Block
+
+### Features
+- [----] Update Intern tooltip to show I/O block and controller requirements
+- [----] Update Intern tooltip to mention manual placement of certain blocks
+- [#401] Add Ore dictionary chests to the recipes
+- [#402] Add alternative Stygian Iron Ore recipe requiring 2 Iron ingots instead of 1 Iron ore
+
 # 1.12.2-1.4.8
 ### Fixes
 - [#398] Fix /woot give and /woot flush permissions [hopefully]
