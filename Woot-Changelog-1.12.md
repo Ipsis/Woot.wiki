@@ -1,3 +1,10 @@
+# 1.12.2-1.4.10 (To Do)
+### Fixes
+- [#407] allowBmCrystal now correctly disables recipe
+
+### Featuers
+- [#405] Prism recipe now uses ore dictionary
+
 # 1.12.2-1.4.9
 ### Fixes
 - [----] Update guide to fix Guide Block -> Factory Layout Block
