@@ -1,4 +1,4 @@
-# 1.12.2-1.4.10 (To Do)
+# 1.12.2-1.4.10
 ### Fixes
 - [#407] allowBmCrystal now correctly disables recipe
 
