@@ -3,7 +3,7 @@
 - [#407] allowBmCrystal now correctly disables recipe
 
 ### Features
-- [#411] Alternative factory block recipes based off factory generated shards [allowShardRecipe=true]
+- [#411] Alternative factory block recipes based off factory generated shards [allowShardRecipe=true](blame Mischief Of Mice)
 - [#405] Prism recipe now uses ore dictionary
 
 # 1.12.2-1.4.9
