@@ -2,7 +2,8 @@
 ### Fixes
 - [#407] allowBmCrystal now correctly disables recipe
 
-### Featuers
+### Features
+- [#411] Alternative factory block recipes based off factory generated shards [allowShardRecipe=true]
 - [#405] Prism recipe now uses ore dictionary
 
 # 1.12.2-1.4.9
