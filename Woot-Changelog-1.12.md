@@ -1,3 +1,11 @@
+# 1.12.2-1.4.11 (To be released)
+### Fixes
+- Headhunter enchantability and overlevelling fixes by Lykrast
+- Fix incorrect rune count displayed for Blood Magic LE tank - visual bug only
+
+### Features
+- [#406] Ender Dragon now 100% drops 1 Quark dragon scale
+
 # 1.12.2-1.4.10
 ### Fixes
 - [#407] allowBmCrystal now correctly disables recipe
