@@ -5,6 +5,7 @@
 
 ### Features
 - [#406] Ender Dragon now 100% drops 1 Quark dragon scale
+- [#415] Add entitygenerateonlylist to disable capture of a mob via an ender shard - default is empty
 
 # 1.12.2-1.4.10
 ### Fixes
