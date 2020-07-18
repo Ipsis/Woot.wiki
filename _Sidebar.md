@@ -6,7 +6,7 @@
 
 **Configuration 1.15**
 * [woot-common.toml](Woot-CommonToml)
-* [Custom drops and ingredients(Woot-CustomMobs)
+* [Custom drops and ingredients](Woot-CustomMobs)
 
 **Configuration 1.12**
 * [woot.cfg](Woot-WootCfg)
