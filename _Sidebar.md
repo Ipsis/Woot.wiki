@@ -4,6 +4,10 @@
 * [Minecraft Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2659457-woot-the-alternative-mob-factory)
 * [Power Calculation 1.12](Woot-PowerCalc)
 
+**Configuration 1.15**
+* [woot-common.toml](Woot-CommonToml)
+* [Custom drops and ingredients(Woot-CustomMobs)
+
 **Configuration 1.12**
 * [woot.cfg](Woot-WootCfg)
 * [factory_config.json](Woot-FactoryConfig)
