@@ -11,6 +11,7 @@ You can override/add to
 * Fluid Vat recipes [woot:fluidconvertor]
 * Injection Press recipes [woot:infuser]
 * Vanilla crafting recipes
+* Drop rates for exotics are in a loot table
 
 ```json
 datapacks/testpack/data/tpack/recipes/factory/wither.json
